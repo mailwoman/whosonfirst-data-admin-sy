@@ -9,6 +9,18 @@
     "geom:bbox":"41.5793,36.64064,41.5793,36.64064",
     "geom:latitude":36.64064,
     "geom:longitude":41.5793,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Az Zahran",
+    "gn:country_code":"SY",
+    "gn:dem":353,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11807039,
+    "gn:latitude":36.64064,
+    "gn:longitude":41.5793,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Az\u0327 Z\u0327ahr\u0101n",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779193 (Quamishli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11807039: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11807039"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058107,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Az\u0327 Z\u0327ahr\u0101n",
     "wof:parent_id":1108779193,
     "wof:placetype":"locality",

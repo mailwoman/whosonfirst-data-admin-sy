@@ -9,6 +9,18 @@
     "geom:bbox":"39.44794,36.57788,39.44794,36.57788",
     "geom:latitude":36.57788,
     "geom:longitude":39.44794,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Ad Dihlayz",
+    "gn:country_code":"SY",
+    "gn:dem":365,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11805954,
+    "gn:latitude":36.57788,
+    "gn:longitude":39.44794,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Ad Dihlayz",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779197 (Tell Abiad), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11805954: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11805954"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057944,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Ad Dihlayz",
     "wof:parent_id":1108779197,
     "wof:placetype":"locality",

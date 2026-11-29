@@ -9,6 +9,18 @@
     "geom:bbox":"38.3142,35.98335,38.3142,35.98335",
     "geom:latitude":35.98335,
     "geom:longitude":38.3142,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Al Wasitah",
+    "gn:country_code":"SY",
+    "gn:dem":351,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11785737,
+    "gn:latitude":35.98335,
+    "gn:longitude":38.3142,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Al W\u0101si\u0163ah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779103 (Ath-Thawrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11785737: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11785737"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057849,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Al W\u0101si\u0163ah",
     "wof:parent_id":1108779103,
     "wof:placetype":"locality",

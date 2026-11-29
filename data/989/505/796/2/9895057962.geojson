@@ -9,6 +9,18 @@
     "geom:bbox":"39.00111,35.50205,39.00111,35.50205",
     "geom:latitude":35.50205,
     "geom:longitude":39.00111,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Az Zamlah ash Sharqiyah",
+    "gn:country_code":"SY",
+    "gn:dem":372,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11805985,
+    "gn:latitude":35.50205,
+    "gn:longitude":39.00111,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Az Zamlah ash Sharq\u012byah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779103 (Ath-Thawrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11805985: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11805985"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057962,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Az Zamlah ash Sharq\u012byah",
     "wof:parent_id":1108779103,
     "wof:placetype":"locality",

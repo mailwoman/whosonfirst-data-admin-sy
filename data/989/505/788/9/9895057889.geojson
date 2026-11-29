@@ -9,6 +9,18 @@
     "geom:bbox":"38.53941,36.15721,38.53941,36.15721",
     "geom:latitude":36.15721,
     "geom:longitude":38.53941,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Dahwah",
+    "gn:country_code":"SY",
+    "gn:dem":359,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11805601,
+    "gn:latitude":36.15721,
+    "gn:longitude":38.53941,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"\u1e10a\u1e29wah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779103 (Ath-Thawrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11805601: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11805601"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057889,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"\u1e10a\u1e29wah",
     "wof:parent_id":1108779103,
     "wof:placetype":"locality",

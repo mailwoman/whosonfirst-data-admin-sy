@@ -9,6 +9,18 @@
     "geom:bbox":"36.29799,32.98204,36.29799,32.98204",
     "geom:latitude":32.98204,
     "geom:longitude":36.29799,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Az Zabayir",
+    "gn:country_code":"SY",
+    "gn:dem":613,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12211833,
+    "gn:latitude":32.98204,
+    "gn:longitude":36.29799,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"Az Zab\u0101yir",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779177 (Izra'), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12211833: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12211833"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058248,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Az Zab\u0101yir",
     "wof:parent_id":1108779177,
     "wof:placetype":"locality",

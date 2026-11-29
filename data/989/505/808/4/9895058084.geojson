@@ -9,6 +9,18 @@
     "geom:bbox":"41.29242,36.58264,41.29242,36.58264",
     "geom:latitude":36.58264,
     "geom:longitude":41.29242,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Al Jamiliyah",
+    "gn:country_code":"SY",
+    "gn:dem":359,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11806937,
+    "gn:latitude":36.58264,
+    "gn:longitude":41.29242,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Al Jam\u012bl\u012byah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779193 (Quamishli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11806937: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11806937"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058084,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Al Jam\u012bl\u012byah",
     "wof:parent_id":1108779193,
     "wof:placetype":"locality",

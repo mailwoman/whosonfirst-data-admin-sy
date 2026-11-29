@@ -9,6 +9,18 @@
     "geom:bbox":"40.76277,36.56696,40.76277,36.56696",
     "geom:latitude":36.56696,
     "geom:longitude":40.76277,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"As Sulaymaniyah",
+    "gn:country_code":"SY",
+    "gn:dem":309,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12055936,
+    "gn:latitude":36.56696,
+    "gn:longitude":40.76277,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"As Sulaym\u0101n\u012byah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779189 (Al-Hasakeh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12055936: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12055936"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058135,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"As Sulaym\u0101n\u012byah",
     "wof:parent_id":1108779189,
     "wof:placetype":"locality",

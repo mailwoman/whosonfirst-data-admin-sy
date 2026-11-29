@@ -9,6 +9,18 @@
     "geom:bbox":"36.45192,32.97102,36.45192,32.97102",
     "geom:latitude":32.97102,
     "geom:longitude":36.45192,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"An Nasiriyah",
+    "gn:country_code":"SY",
+    "gn:dem":725,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12211729,
+    "gn:latitude":32.97102,
+    "gn:longitude":36.45192,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"An N\u0101\u015fir\u012byah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779179 (Shahba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12211729: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12211729"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058242,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"An N\u0101\u015fir\u012byah",
     "wof:parent_id":1108779179,
     "wof:placetype":"locality",

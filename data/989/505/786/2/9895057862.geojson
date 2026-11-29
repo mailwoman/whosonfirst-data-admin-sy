@@ -9,6 +9,18 @@
     "geom:bbox":"38.01803,36.17805,38.01803,36.17805",
     "geom:latitude":36.17805,
     "geom:longitude":38.01803,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Habbubah Kabirah",
+    "gn:country_code":"SY",
+    "gn:dem":331,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11805462,
+    "gn:latitude":36.17805,
+    "gn:longitude":38.01803,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"\u1e28abb\u016bbah Kab\u012brah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779205 (Menbij), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11805462: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11805462"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057862,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"\u1e28abb\u016bbah Kab\u012brah",
     "wof:parent_id":1108779205,
     "wof:placetype":"locality",

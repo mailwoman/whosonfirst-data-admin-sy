@@ -9,6 +9,18 @@
     "geom:bbox":"36.89969,36.53623,36.89969,36.53623",
     "geom:latitude":36.53623,
     "geom:longitude":36.89969,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Bayt Liyun Darnanyan",
+    "gn:country_code":"SY",
+    "gn:dem":323,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12094922,
+    "gn:latitude":36.53623,
+    "gn:longitude":36.89969,
+    "gn:modification_date":"2019-10-12",
+    "gn:name":"Bayt Liy\u016bn D\u0101rn\u0101ny\u0101n",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779089 (Afrin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12094922: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12094922"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058152,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Bayt Liy\u016bn D\u0101rn\u0101ny\u0101n",
     "wof:parent_id":1108779089,
     "wof:placetype":"locality",

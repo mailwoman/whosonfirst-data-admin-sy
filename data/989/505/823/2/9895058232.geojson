@@ -9,6 +9,18 @@
     "geom:bbox":"36.03035,32.90062,36.03035,32.90062",
     "geom:latitude":32.90062,
     "geom:longitude":36.03035,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Matakhkh al Himar",
+    "gn:country_code":"SY",
+    "gn:dem":577,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12210753,
+    "gn:latitude":32.90062,
+    "gn:longitude":36.03035,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"Matakhkh al \u1e28im\u0101r",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779177 (Izra'), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12210753: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12210753"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058232,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Matakhkh al \u1e28im\u0101r",
     "wof:parent_id":1108779177,
     "wof:placetype":"locality",

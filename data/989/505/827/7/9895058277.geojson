@@ -9,6 +9,19 @@
     "geom:bbox":"40.39395,36.60463,40.39395,36.60463",
     "geom:latitude":36.60463,
     "geom:longitude":40.39395,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"173812",
+    "gn:asciiname":"Abu Tinah",
+    "gn:country_code":"SY",
+    "gn:dem":329,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13440499,
+    "gn:latitude":36.60463,
+    "gn:longitude":40.39395,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ab\u016b T\u012bnah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779189 (Al-Hasakeh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13440499: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13440499"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895058277,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Ab\u016b T\u012bnah",
     "wof:parent_id":1108779189,
     "wof:placetype":"locality",

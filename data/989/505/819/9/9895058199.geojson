@@ -9,6 +9,18 @@
     "geom:bbox":"36.03611,32.79128,36.03611,32.79128",
     "geom:latitude":32.79128,
     "geom:longitude":36.03611,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Siham al Jazirah",
+    "gn:country_code":"SY",
+    "gn:dem":482,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12210383,
+    "gn:latitude":32.79128,
+    "gn:longitude":36.03611,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"Sih\u0101m al Jaz\u012brah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779077 (Dar'a), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12210383: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12210383"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058199,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Sih\u0101m al Jaz\u012brah",
     "wof:parent_id":1108779077,
     "wof:placetype":"locality",

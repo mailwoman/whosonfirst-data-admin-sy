@@ -9,6 +9,19 @@
     "geom:bbox":"36.80921,36.79426,36.80921,36.79426",
     "geom:latitude":36.79426,
     "geom:longitude":36.80921,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"174184",
+    "gn:asciiname":"Al Qastal",
+    "gn:country_code":"SY",
+    "gn:dem":1241,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13447319,
+    "gn:latitude":36.79426,
+    "gn:longitude":36.80921,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Qas\u0163al",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85678359 (Aleppo), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13447319: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13447319"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895092548,
-    "wof:lastmodified":1795746235,
+    "wof:lastmodified":1795933163,
     "wof:name":"Al Qas\u0163al",
     "wof:parent_id":85678359,
     "wof:placetype":"locality",

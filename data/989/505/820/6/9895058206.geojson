@@ -9,6 +9,18 @@
     "geom:bbox":"36.08236,32.75915,36.08236,32.75915",
     "geom:latitude":32.75915,
     "geom:longitude":36.08236,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Siham al Basitah",
+    "gn:country_code":"SY",
+    "gn:dem":501,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12210484,
+    "gn:latitude":32.75915,
+    "gn:longitude":36.08236,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"Sih\u0101m al Bas\u012b\u0163ah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779077 (Dar'a), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12210484: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12210484"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058206,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Sih\u0101m al Bas\u012b\u0163ah",
     "wof:parent_id":1108779077,
     "wof:placetype":"locality",

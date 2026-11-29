@@ -9,6 +9,18 @@
     "geom:bbox":"40.16215,35.35763,40.16215,35.35763",
     "geom:latitude":35.35763,
     "geom:longitude":40.16215,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Mahattah al-Qitar",
+    "gn:country_code":"SY",
+    "gn:dem":203,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11749474,
+    "gn:latitude":35.35763,
+    "gn:longitude":40.16215,
+    "gn:modification_date":"2017-11-06",
+    "gn:name":"Mahattah al-Qitar",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779157 (Deir-ez-Zor), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11749474: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11749474"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057842,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Mahattah al-Qitar",
     "wof:parent_id":1108779157,
     "wof:placetype":"locality",

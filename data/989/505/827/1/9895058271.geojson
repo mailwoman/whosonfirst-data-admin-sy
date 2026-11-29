@@ -9,6 +9,19 @@
     "geom:bbox":"36.15481,34.97369,36.15481,34.97369",
     "geom:latitude":34.97369,
     "geom:longitude":36.15481,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"8276858",
+    "gn:asciiname":"Jarwah",
+    "gn:country_code":"SY",
+    "gn:dem":499,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13435092,
+    "gn:latitude":34.97369,
+    "gn:longitude":36.15481,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Jarwah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779145 (Dreikish), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13435092: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13435092"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895058271,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Jarwah",
     "wof:parent_id":1108779145,
     "wof:placetype":"locality",

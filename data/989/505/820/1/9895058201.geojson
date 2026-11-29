@@ -9,6 +9,18 @@
     "geom:bbox":"36.06166,32.86929,36.06166,32.86929",
     "geom:latitude":32.86929,
     "geom:longitude":36.06166,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Ad Darshuniyah",
+    "gn:country_code":"SY",
+    "gn:dem":540,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12210402,
+    "gn:latitude":32.86929,
+    "gn:longitude":36.06166,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"Ad Darsh\u016bn\u012byah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779177 (Izra'), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12210402: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12210402"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058201,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Ad Darsh\u016bn\u012byah",
     "wof:parent_id":1108779177,
     "wof:placetype":"locality",

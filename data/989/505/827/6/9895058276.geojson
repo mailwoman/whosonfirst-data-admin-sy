@@ -9,6 +9,19 @@
     "geom:bbox":"40.33696,36.45201,40.33696,36.45201",
     "geom:latitude":36.45201,
     "geom:longitude":40.33696,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"173812",
+    "gn:asciiname":"Al Khaznah",
+    "gn:country_code":"SY",
+    "gn:dem":459,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13440472,
+    "gn:latitude":36.45201,
+    "gn:longitude":40.33696,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Khaznah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779189 (Al-Hasakeh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13440472: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13440472"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895058276,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Al Khaznah",
     "wof:parent_id":1108779189,
     "wof:placetype":"locality",

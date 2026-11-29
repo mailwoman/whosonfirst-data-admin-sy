@@ -9,6 +9,18 @@
     "geom:bbox":"41.27942,36.53937,41.27942,36.53937",
     "geom:latitude":36.53937,
     "geom:longitude":41.27942,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Umm Fakik",
+    "gn:country_code":"SY",
+    "gn:dem":383,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11806941,
+    "gn:latitude":36.53937,
+    "gn:longitude":41.27942,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Umm Fak\u012bk",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779189 (Al-Hasakeh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11806941: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11806941"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058087,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Umm Fak\u012bk",
     "wof:parent_id":1108779189,
     "wof:placetype":"locality",

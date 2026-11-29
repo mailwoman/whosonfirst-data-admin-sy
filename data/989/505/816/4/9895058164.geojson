@@ -9,6 +9,18 @@
     "geom:bbox":"37.38677,36.26194,37.38677,36.26194",
     "geom:latitude":36.26194,
     "geom:longitude":37.38677,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Al Jadidah",
+    "gn:country_code":"SY",
+    "gn:dem":438,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12125120,
+    "gn:latitude":36.26194,
+    "gn:longitude":37.38677,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Al Jad\u012bdah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779161 (Al Bab), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12125120: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12125120"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058164,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Al Jad\u012bdah",
     "wof:parent_id":1108779161,
     "wof:placetype":"locality",

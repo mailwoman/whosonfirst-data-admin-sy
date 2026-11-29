@@ -9,6 +9,18 @@
     "geom:bbox":"36.82026,36.52941,36.82026,36.52941",
     "geom:latitude":36.52941,
     "geom:longitude":36.82026,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Musanakah",
+    "gn:country_code":"SY",
+    "gn:dem":434,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12095079,
+    "gn:latitude":36.52941,
+    "gn:longitude":36.82026,
+    "gn:modification_date":"2019-10-12",
+    "gn:name":"M\u016bs\u0101nakah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779089 (Afrin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12095079: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12095079"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058154,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"M\u016bs\u0101nakah",
     "wof:parent_id":1108779089,
     "wof:placetype":"locality",

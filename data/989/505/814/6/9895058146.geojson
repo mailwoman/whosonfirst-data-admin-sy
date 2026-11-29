@@ -9,6 +9,18 @@
     "geom:bbox":"36.90791,36.70219,36.90791,36.70219",
     "geom:latitude":36.70219,
     "geom:longitude":36.90791,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Ziyarat Qaraqush",
+    "gn:country_code":"SY",
+    "gn:dem":461,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12094760,
+    "gn:latitude":36.70219,
+    "gn:longitude":36.90791,
+    "gn:modification_date":"2019-10-12",
+    "gn:name":"Ziy\u0101rat Qar\u0101q\u016bsh",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779089 (Afrin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12094760: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12094760"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058146,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Ziy\u0101rat Qar\u0101q\u016bsh",
     "wof:parent_id":1108779089,
     "wof:placetype":"locality",

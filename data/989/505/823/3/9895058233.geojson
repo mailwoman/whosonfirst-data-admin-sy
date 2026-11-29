@@ -9,6 +9,18 @@
     "geom:bbox":"36.21377,32.85733,36.21377,32.85733",
     "geom:latitude":32.85733,
     "geom:longitude":36.21377,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Al Julaymid",
+    "gn:country_code":"SY",
+    "gn:dem":566,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12210760,
+    "gn:latitude":32.85733,
+    "gn:longitude":36.21377,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"Al Julaym\u012bd",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779177 (Izra'), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12210760: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12210760"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058233,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Al Julaym\u012bd",
     "wof:parent_id":1108779177,
     "wof:placetype":"locality",

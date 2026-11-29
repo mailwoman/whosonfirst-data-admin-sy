@@ -9,6 +9,18 @@
     "geom:bbox":"39.01481,36.05036,39.01481,36.05036",
     "geom:latitude":36.05036,
     "geom:longitude":39.01481,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Al Yarmuk",
+    "gn:country_code":"SY",
+    "gn:dem":303,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11805563,
+    "gn:latitude":36.05036,
+    "gn:longitude":39.01481,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Al Yarm\u016bk",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779169 (Ar-Raqqa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11805563: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11805563"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057868,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Al Yarm\u016bk",
     "wof:parent_id":1108779169,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"35.76404,33.26237,35.76404,33.26237",
     "geom:latitude":33.26237,
     "geom:longitude":35.76404,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Majdal Shams",
+    "gn:country_code":"SY",
+    "gn:dem":1154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12503665,
+    "gn:latitude":33.26237,
+    "gn:longitude":35.76404,
+    "gn:modification_date":"2023-01-03",
+    "gn:name":"Majdal Shams",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779081 (Quneitra), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12503665: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12503665"
         }
     ],
     "mz:is_current":1,
@@ -76,7 +93,7 @@
         }
     ],
     "wof:id":9895058253,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Majdal Shams",
     "wof:parent_id":1108779081,
     "wof:placetype":"locality",

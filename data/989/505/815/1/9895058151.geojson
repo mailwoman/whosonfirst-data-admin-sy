@@ -9,6 +9,18 @@
     "geom:bbox":"36.9285,36.57416,36.9285,36.57416",
     "geom:latitude":36.57416,
     "geom:longitude":36.9285,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Ash Shaykh Hanan",
+    "gn:country_code":"SY",
+    "gn:dem":452,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12094880,
+    "gn:latitude":36.57416,
+    "gn:longitude":36.9285,
+    "gn:modification_date":"2019-10-12",
+    "gn:name":"Ash Shaykh \u1e28an\u0101n",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779089 (Afrin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12094880: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12094880"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058151,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Ash Shaykh \u1e28an\u0101n",
     "wof:parent_id":1108779089,
     "wof:placetype":"locality",

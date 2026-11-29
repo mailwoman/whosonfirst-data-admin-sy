@@ -9,6 +9,18 @@
     "geom:bbox":"41.26589,36.65031,41.26589,36.65031",
     "geom:latitude":36.65031,
     "geom:longitude":41.26589,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Tuffahiyah",
+    "gn:country_code":"SY",
+    "gn:dem":340,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11806939,
+    "gn:latitude":36.65031,
+    "gn:longitude":41.26589,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Tuff\u0101\u1e29\u012byah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779193 (Quamishli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11806939: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11806939"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058085,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Tuff\u0101\u1e29\u012byah",
     "wof:parent_id":1108779193,
     "wof:placetype":"locality",

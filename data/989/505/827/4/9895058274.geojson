@@ -9,6 +9,19 @@
     "geom:bbox":"38.72531,36.04584,38.72531,36.04584",
     "geom:latitude":36.04584,
     "geom:longitude":38.72531,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"172956",
+    "gn:asciiname":"Ar Rashid",
+    "gn:country_code":"SY",
+    "gn:dem":281,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13440464,
+    "gn:latitude":36.04584,
+    "gn:longitude":38.72531,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ar Rash\u012bd",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779169 (Ar-Raqqa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13440464: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13440464"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895058274,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Ar Rash\u012bd",
     "wof:parent_id":1108779169,
     "wof:placetype":"locality",

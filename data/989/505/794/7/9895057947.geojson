@@ -9,6 +9,18 @@
     "geom:bbox":"39.49133,36.64246,39.49133,36.64246",
     "geom:latitude":36.64246,
     "geom:longitude":39.49133,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Al Khuwayrah al Kabirah",
+    "gn:country_code":"SY",
+    "gn:dem":388,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11805957,
+    "gn:latitude":36.64246,
+    "gn:longitude":39.49133,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Al Khuwayrah al Kab\u012brah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779197 (Tell Abiad), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11805957: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11805957"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057947,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Al Khuwayrah al Kab\u012brah",
     "wof:parent_id":1108779197,
     "wof:placetype":"locality",

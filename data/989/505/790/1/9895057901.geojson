@@ -9,6 +9,18 @@
     "geom:bbox":"38.66136,36.29648,38.66136,36.29648",
     "geom:latitude":36.29648,
     "geom:longitude":38.66136,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Khirbat Hadlah",
+    "gn:country_code":"SY",
+    "gn:dem":338,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11805618,
+    "gn:latitude":36.29648,
+    "gn:longitude":38.66136,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Khirbat Hadlah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779197 (Tell Abiad), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11805618: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11805618"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057901,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Khirbat Hadlah",
     "wof:parent_id":1108779197,
     "wof:placetype":"locality",

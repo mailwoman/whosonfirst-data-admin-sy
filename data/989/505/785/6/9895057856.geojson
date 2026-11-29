@@ -9,6 +9,18 @@
     "geom:bbox":"38.24528,35.87076,38.24528,35.87076",
     "geom:latitude":35.87076,
     "geom:longitude":38.24528,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Ghazalah Sharqiyah",
+    "gn:country_code":"SY",
+    "gn:dem":344,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11805455,
+    "gn:latitude":35.87076,
+    "gn:longitude":38.24528,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Ghaz\u0101lah Sharq\u012byah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779103 (Ath-Thawrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11805455: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11805455"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057856,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Ghaz\u0101lah Sharq\u012byah",
     "wof:parent_id":1108779103,
     "wof:placetype":"locality",
