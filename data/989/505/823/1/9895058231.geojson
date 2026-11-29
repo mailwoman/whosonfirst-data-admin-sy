@@ -9,6 +9,18 @@
     "geom:bbox":"36.23712,32.99677,36.23712,32.99677",
     "geom:latitude":32.99677,
     "geom:longitude":36.23712,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"At Tahin",
+    "gn:country_code":"SY",
+    "gn:dem":594,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12210744,
+    "gn:latitude":32.99677,
+    "gn:longitude":36.23712,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"A\u0163 \u0162a\u1e29\u012bn",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779137 (As-Sanamayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12210744: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12210744"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058231,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"A\u0163 \u0162a\u1e29\u012bn",
     "wof:parent_id":1108779137,
     "wof:placetype":"locality",

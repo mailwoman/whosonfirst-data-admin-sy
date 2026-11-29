@@ -9,6 +9,18 @@
     "geom:bbox":"36.21399,32.86805,36.21399,32.86805",
     "geom:latitude":32.86805,
     "geom:longitude":36.21399,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Aradi al Kharzah",
+    "gn:country_code":"SY",
+    "gn:dem":572,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12210678,
+    "gn:latitude":32.86805,
+    "gn:longitude":36.21399,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"Ar\u0101\u1e11\u012b al Kharzah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779177 (Izra'), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12210678: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12210678"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058219,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Ar\u0101\u1e11\u012b al Kharzah",
     "wof:parent_id":1108779177,
     "wof:placetype":"locality",

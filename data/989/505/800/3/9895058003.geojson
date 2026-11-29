@@ -9,6 +9,18 @@
     "geom:bbox":"40.40031,36.72693,40.40031,36.72693",
     "geom:latitude":36.72693,
     "geom:longitude":40.40031,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Al Fakkah",
+    "gn:country_code":"SY",
+    "gn:dem":341,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11806691,
+    "gn:latitude":36.72693,
+    "gn:longitude":40.40031,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Al Fakkah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779189 (Al-Hasakeh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11806691: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11806691"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058003,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Al Fakkah",
     "wof:parent_id":1108779189,
     "wof:placetype":"locality",

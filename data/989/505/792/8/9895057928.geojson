@@ -9,6 +9,18 @@
     "geom:bbox":"39.19041,36.40136,39.19041,36.40136",
     "geom:latitude":36.40136,
     "geom:longitude":39.19041,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Usaylim",
+    "gn:country_code":"SY",
+    "gn:dem":328,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11805931,
+    "gn:latitude":36.40136,
+    "gn:longitude":39.19041,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"U\u015faylim",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779197 (Tell Abiad), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11805931: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11805931"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057928,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"U\u015faylim",
     "wof:parent_id":1108779197,
     "wof:placetype":"locality",

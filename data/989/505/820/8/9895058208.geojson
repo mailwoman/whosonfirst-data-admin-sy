@@ -9,6 +9,18 @@
     "geom:bbox":"36.12005,32.99272,36.12005,32.99272",
     "geom:latitude":32.99272,
     "geom:longitude":36.12005,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Siham Hamad",
+    "gn:country_code":"SY",
+    "gn:dem":611,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12210535,
+    "gn:latitude":32.99272,
+    "gn:longitude":36.12005,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"Sih\u0101m \u1e28amad",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779137 (As-Sanamayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12210535: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12210535"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058208,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Sih\u0101m \u1e28amad",
     "wof:parent_id":1108779137,
     "wof:placetype":"locality",

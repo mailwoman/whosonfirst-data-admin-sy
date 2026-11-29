@@ -9,6 +9,18 @@
     "geom:bbox":"41.60198,36.64453,41.60198,36.64453",
     "geom:latitude":36.64453,
     "geom:longitude":41.60198,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Tuhamah Gharbiyah",
+    "gn:country_code":"SY",
+    "gn:dem":354,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11807038,
+    "gn:latitude":36.64453,
+    "gn:longitude":41.60198,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Tuh\u0101mah Gharb\u012byah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779193 (Quamishli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11807038: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11807038"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058106,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Tuh\u0101mah Gharb\u012byah",
     "wof:parent_id":1108779193,
     "wof:placetype":"locality",

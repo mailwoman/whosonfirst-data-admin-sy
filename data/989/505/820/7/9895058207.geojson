@@ -9,6 +9,18 @@
     "geom:bbox":"36.13061,32.94568,36.13061,32.94568",
     "geom:latitude":32.94568,
     "geom:longitude":36.13061,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Umm ad Dananir",
+    "gn:country_code":"SY",
+    "gn:dem":572,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12210525,
+    "gn:latitude":32.94568,
+    "gn:longitude":36.13061,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"Umm ad Dan\u0101n\u012br",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779137 (As-Sanamayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12210525: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12210525"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058207,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Umm ad Dan\u0101n\u012br",
     "wof:parent_id":1108779137,
     "wof:placetype":"locality",

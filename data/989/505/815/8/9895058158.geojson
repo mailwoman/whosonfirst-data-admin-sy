@@ -9,6 +9,18 @@
     "geom:bbox":"36.71139,36.52382,36.71139,36.52382",
     "geom:latitude":36.52382,
     "geom:longitude":36.71139,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Tall Biri",
+    "gn:country_code":"SY",
+    "gn:dem":548,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12108916,
+    "gn:latitude":36.52382,
+    "gn:longitude":36.71139,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Tall B\u012br\u012b",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779089 (Afrin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12108916: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12108916"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058158,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Tall B\u012br\u012b",
     "wof:parent_id":1108779089,
     "wof:placetype":"locality",

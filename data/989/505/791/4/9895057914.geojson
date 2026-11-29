@@ -9,6 +9,18 @@
     "geom:bbox":"38.54525,36.01204,38.54525,36.01204",
     "geom:latitude":36.01204,
     "geom:longitude":38.54525,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Al Mahmudli",
+    "gn:country_code":"SY",
+    "gn:dem":335,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11805636,
+    "gn:latitude":36.01204,
+    "gn:longitude":38.54525,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Al Ma\u1e29m\u016bdl\u012b",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779103 (Ath-Thawrah), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11805636: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11805636"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057914,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Al Ma\u1e29m\u016bdl\u012b",
     "wof:parent_id":1108779103,
     "wof:placetype":"locality",

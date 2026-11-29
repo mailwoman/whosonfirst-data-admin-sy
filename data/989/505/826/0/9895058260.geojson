@@ -9,6 +9,19 @@
     "geom:bbox":"41.01258,36.00413,41.01258,36.00413",
     "geom:latitude":36.00413,
     "geom:longitude":41.01258,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"173812",
+    "gn:asciiname":"Mastur",
+    "gn:country_code":"SY",
+    "gn:dem":268,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13415187,
+    "gn:latitude":36.00413,
+    "gn:longitude":41.01258,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Mast\u016br",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779189 (Al-Hasakeh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13415187: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13415187"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895058260,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Mast\u016br",
     "wof:parent_id":1108779189,
     "wof:placetype":"locality",

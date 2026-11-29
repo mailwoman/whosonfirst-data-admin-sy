@@ -9,6 +9,19 @@
     "geom:bbox":"36.24177,34.85765,36.24177,34.85765",
     "geom:latitude":34.85765,
     "geom:longitude":36.24177,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"165059",
+    "gn:asciiname":"Al Kafrun",
+    "gn:country_code":"SY",
+    "gn:dem":502,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13436488,
+    "gn:latitude":34.85765,
+    "gn:longitude":36.24177,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Al Kafr\u016bn",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779209 (Safita), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13436488: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13436488"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895058272,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Al Kafr\u016bn",
     "wof:parent_id":1108779209,
     "wof:placetype":"locality",

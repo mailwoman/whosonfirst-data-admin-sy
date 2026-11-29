@@ -9,6 +9,18 @@
     "geom:bbox":"36.43112,32.98538,36.43112,32.98538",
     "geom:latitude":32.98538,
     "geom:longitude":36.43112,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Al Marami",
+    "gn:country_code":"SY",
+    "gn:dem":697,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12211719,
+    "gn:latitude":32.98538,
+    "gn:longitude":36.43112,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"Al Mar\u0101m\u012b",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779179 (Shahba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12211719: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12211719"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058241,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Al Mar\u0101m\u012b",
     "wof:parent_id":1108779179,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"41.15702,35.41331,41.15702,35.41331",
     "geom:latitude":35.41331,
     "geom:longitude":41.15702,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Bir Al-Rawdah",
+    "gn:country_code":"SY",
+    "gn:dem":176,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":11903433,
+    "gn:latitude":35.41331,
+    "gn:longitude":41.15702,
+    "gn:modification_date":"2018-07-20",
+    "gn:name":"Bir Al-Rawdah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779157 (Deir-ez-Zor), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11903433: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11903433"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058132,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Bir Al-Rawdah",
     "wof:parent_id":1108779157,
     "wof:placetype":"locality",

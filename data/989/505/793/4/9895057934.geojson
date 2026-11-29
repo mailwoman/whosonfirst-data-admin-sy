@@ -9,6 +9,18 @@
     "geom:bbox":"39.58392,36.56157,39.58392,36.56157",
     "geom:latitude":36.56157,
     "geom:longitude":39.58392,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Al Khatun",
+    "gn:country_code":"SY",
+    "gn:dem":377,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11805941,
+    "gn:latitude":36.56157,
+    "gn:longitude":39.58392,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Al Kh\u0101t\u016bn",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779197 (Tell Abiad), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11805941: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11805941"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057934,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Al Kh\u0101t\u016bn",
     "wof:parent_id":1108779197,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"41.86175,36.77329,41.86175,36.77329",
     "geom:latitude":36.77329,
     "geom:longitude":41.86175,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Ash Shufah al Kabirah",
+    "gn:country_code":"SY",
+    "gn:dem":369,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11807068,
+    "gn:latitude":36.77329,
+    "gn:longitude":41.86175,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Ash Sh\u016bfah al Kab\u012brah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779191 (Al-Malikeyyeh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11807068: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11807068"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058129,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Ash Sh\u016bfah al Kab\u012brah",
     "wof:parent_id":1108779191,
     "wof:placetype":"locality",

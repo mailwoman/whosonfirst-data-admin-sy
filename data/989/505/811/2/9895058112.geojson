@@ -9,6 +9,18 @@
     "geom:bbox":"41.85674,36.69364,41.85674,36.69364",
     "geom:latitude":36.69364,
     "geom:longitude":41.85674,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Akhu Dalshah",
+    "gn:country_code":"SY",
+    "gn:dem":364,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11807045,
+    "gn:latitude":36.69364,
+    "gn:longitude":41.85674,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Akh\u016b Dalshah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779191 (Al-Malikeyyeh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11807045: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11807045"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058112,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Akh\u016b Dalshah",
     "wof:parent_id":1108779191,
     "wof:placetype":"locality",

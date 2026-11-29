@@ -9,6 +9,18 @@
     "geom:bbox":"41.5066,36.70251,41.5066,36.70251",
     "geom:latitude":36.70251,
     "geom:longitude":41.5066,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Mushayrifat al Humr",
+    "gn:country_code":"SY",
+    "gn:dem":348,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11807036,
+    "gn:latitude":36.70251,
+    "gn:longitude":41.5066,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Mushayrifat al \u1e28umr",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779193 (Quamishli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11807036: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11807036"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058104,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Mushayrifat al \u1e28umr",
     "wof:parent_id":1108779193,
     "wof:placetype":"locality",

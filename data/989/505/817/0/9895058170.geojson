@@ -9,6 +9,18 @@
     "geom:bbox":"36.49355,32.51036,36.49355,32.51036",
     "geom:latitude":32.51036,
     "geom:longitude":36.49355,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Ard an Nasrani",
+    "gn:country_code":"SY",
+    "gn:dem":882,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12209003,
+    "gn:latitude":32.51036,
+    "gn:longitude":36.49355,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"Ar\u1e11 an Na\u015fr\u0101n\u012b",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779077 (Dar'a), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12209003: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12209003"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058170,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Ar\u1e11 an Na\u015fr\u0101n\u012b",
     "wof:parent_id":1108779077,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"37.48186,36.41206,37.48186,36.41206",
     "geom:latitude":36.41206,
     "geom:longitude":37.48186,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Sadd al Khashkhashat",
+    "gn:country_code":"SY",
+    "gn:dem":480,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12127075,
+    "gn:latitude":36.41206,
+    "gn:longitude":37.48186,
+    "gn:modification_date":"2020-02-10",
+    "gn:name":"Sadd al Khashkh\u0101sh\u0101t",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779161 (Al Bab), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12127075: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12127075"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058166,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Sadd al Khashkh\u0101sh\u0101t",
     "wof:parent_id":1108779161,
     "wof:placetype":"locality",

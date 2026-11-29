@@ -9,6 +9,19 @@
     "geom:bbox":"36.11418,33.38104,36.11418,33.38104",
     "geom:latitude":33.38104,
     "geom:longitude":36.11418,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"165928",
+    "gn:asciiname":"Burays",
+    "gn:country_code":"SY",
+    "gn:dem":819,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13434022,
+    "gn:latitude":33.38104,
+    "gn:longitude":36.11418,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Buray\u015f",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779139 (Qatana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13434022: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13434022"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895058267,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Buray\u015f",
     "wof:parent_id":1108779139,
     "wof:placetype":"locality",

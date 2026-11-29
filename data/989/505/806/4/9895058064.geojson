@@ -9,6 +9,18 @@
     "geom:bbox":"41.15208,36.53201,41.15208,36.53201",
     "geom:latitude":36.53201,
     "geom:longitude":41.15208,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Khuwaytilat Hammud",
+    "gn:country_code":"SY",
+    "gn:dem":379,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11806910,
+    "gn:latitude":36.53201,
+    "gn:longitude":41.15208,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Khuwaytilat \u1e28amm\u016bd",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779189 (Al-Hasakeh), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11806910: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11806910"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058064,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Khuwaytilat \u1e28amm\u016bd",
     "wof:parent_id":1108779189,
     "wof:placetype":"locality",

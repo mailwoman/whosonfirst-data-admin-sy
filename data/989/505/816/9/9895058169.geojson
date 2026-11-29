@@ -9,6 +9,18 @@
     "geom:bbox":"36.32012,32.74131,36.32012,32.74131",
     "geom:latitude":32.74131,
     "geom:longitude":36.32012,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Al Maskunah",
+    "gn:country_code":"SY",
+    "gn:dem":641,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":12208768,
+    "gn:latitude":32.74131,
+    "gn:longitude":36.32012,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"Al Mask\u016bnah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779177 (Izra'), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12208768: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12208768"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058169,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Al Mask\u016bnah",
     "wof:parent_id":1108779177,
     "wof:placetype":"locality",

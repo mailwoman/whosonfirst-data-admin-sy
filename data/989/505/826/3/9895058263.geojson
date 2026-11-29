@@ -9,6 +9,19 @@
     "geom:bbox":"35.86761,35.71443,35.86761,35.71443",
     "geom:latitude":35.71443,
     "geom:longitude":35.86761,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"173577",
+    "gn:asciiname":"Al Qafr",
+    "gn:country_code":"SY",
+    "gn:dem":9,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13417164,
+    "gn:latitude":35.71443,
+    "gn:longitude":35.86761,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Al Qafr",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779125 (Lattakia), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13417164: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13417164"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895058263,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Al Qafr",
     "wof:parent_id":1108779125,
     "wof:placetype":"locality",

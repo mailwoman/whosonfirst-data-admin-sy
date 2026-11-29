@@ -9,6 +9,18 @@
     "geom:bbox":"38.58445,36.18276,38.58445,36.18276",
     "geom:latitude":36.18276,
     "geom:longitude":38.58445,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Umm al Hawiyah",
+    "gn:country_code":"SY",
+    "gn:dem":330,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11805602,
+    "gn:latitude":36.18276,
+    "gn:longitude":38.58445,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Umm al \u1e28aw\u012byah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779169 (Ar-Raqqa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11805602: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11805602"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057890,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Umm al \u1e28aw\u012byah",
     "wof:parent_id":1108779169,
     "wof:placetype":"locality",

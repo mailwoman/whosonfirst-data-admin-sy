@@ -9,6 +9,18 @@
     "geom:bbox":"36.23326,32.85137,36.23326,32.85137",
     "geom:latitude":32.85137,
     "geom:longitude":36.23326,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Aradi al Mashtal",
+    "gn:country_code":"SY",
+    "gn:dem":573,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12210712,
+    "gn:latitude":32.85137,
+    "gn:longitude":36.23326,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"Ar\u0101\u1e11\u012b al Mashtal",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779177 (Izra'), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12210712: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12210712"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058223,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Ar\u0101\u1e11\u012b al Mashtal",
     "wof:parent_id":1108779177,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"36.74917,34.67625,36.74917,34.67625",
     "geom:latitude":34.67625,
     "geom:longitude":36.74917,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"169576",
+    "gn:asciiname":"al-Awras",
+    "gn:country_code":"SY",
+    "gn:dem":569,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13513078,
+    "gn:latitude":34.67625,
+    "gn:longitude":36.74917,
+    "gn:modification_date":"2025-09-10",
+    "gn:name":"al-Awras",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779211 (Homs), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13513078: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13513078"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895058280,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"al-Awras",
     "wof:parent_id":1108779211,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"36.01735,32.76099,36.01735,32.76099",
     "geom:latitude":32.76099,
     "geom:longitude":36.01735,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Ar Ruqayqidi",
+    "gn:country_code":"SY",
+    "gn:dem":455,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12210375,
+    "gn:latitude":32.76099,
+    "gn:longitude":36.01735,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"Ar Ruqayq\u012bd\u012b",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779077 (Dar'a), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12210375: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12210375"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058195,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Ar Ruqayq\u012bd\u012b",
     "wof:parent_id":1108779077,
     "wof:placetype":"locality",

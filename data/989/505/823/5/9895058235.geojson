@@ -9,6 +9,18 @@
     "geom:bbox":"36.1322,32.94076,36.1322,32.94076",
     "geom:latitude":32.94076,
     "geom:longitude":36.1322,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Zaqamis",
+    "gn:country_code":"SY",
+    "gn:dem":575,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12210773,
+    "gn:latitude":32.94076,
+    "gn:longitude":36.1322,
+    "gn:modification_date":"2021-01-13",
+    "gn:name":"Zaq\u0101m\u012bs",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779137 (As-Sanamayn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12210773: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12210773"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058235,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Zaq\u0101m\u012bs",
     "wof:parent_id":1108779137,
     "wof:placetype":"locality",

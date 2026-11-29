@@ -9,6 +9,18 @@
     "geom:bbox":"38.70147,36.49516,38.70147,36.49516",
     "geom:latitude":36.49516,
     "geom:longitude":38.70147,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Laqtah",
+    "gn:country_code":"SY",
+    "gn:dem":400,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11805624,
+    "gn:latitude":36.49516,
+    "gn:longitude":38.70147,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Laq\u0163ah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779197 (Tell Abiad), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11805624: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11805624"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057907,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Laq\u0163ah",
     "wof:parent_id":1108779197,
     "wof:placetype":"locality",

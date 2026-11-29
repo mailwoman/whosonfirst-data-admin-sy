@@ -9,6 +9,19 @@
     "geom:bbox":"40.47265,35.59814,40.47265,35.59814",
     "geom:latitude":35.59814,
     "geom:longitude":40.47265,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"170793",
+    "gn:asciiname":"Ruwayshid",
+    "gn:country_code":"SY",
+    "gn:dem":225,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13440468,
+    "gn:latitude":35.59814,
+    "gn:longitude":40.47265,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ruwayshid",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779157 (Deir-ez-Zor), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13440468: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13440468"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895058275,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Ruwayshid",
     "wof:parent_id":1108779157,
     "wof:placetype":"locality",

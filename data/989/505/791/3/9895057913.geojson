@@ -9,6 +9,18 @@
     "geom:bbox":"38.63384,36.47266,38.63384,36.47266",
     "geom:latitude":36.47266,
     "geom:longitude":38.63384,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Kharab Sihrij Gharbiyah",
+    "gn:country_code":"SY",
+    "gn:dem":382,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11805635,
+    "gn:latitude":36.47266,
+    "gn:longitude":38.63384,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Khar\u0101b \u015eihr\u012bj Gharb\u012byah",
+    "gn:timezone":"Asia/Damascus",
     "iso:country":"SY",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108779073 (Ain Al Arab), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11805635: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11805635"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057913,
-    "wof:lastmodified":1795735038,
+    "wof:lastmodified":1795933163,
     "wof:name":"Khar\u0101b \u015eihr\u012bj Gharb\u012byah",
     "wof:parent_id":1108779073,
     "wof:placetype":"locality",
